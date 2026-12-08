@@ -1,0 +1,8 @@
+NUESTRO PRIMER AÑO 💜
+
+1. Abre index.html en un navegador para revisar la página.
+2. La carpeta media contiene las fotografías y videos. No la separes del archivo index.html.
+3. Para publicarla y obtener un enlace público, descomprime el ZIP y sube la carpeta completa a un alojamiento estático, por ejemplo https://app.netlify.com/drop.
+4. Cuando exista el enlace público definitivo, se puede generar el QR que abrirá esta página.
+
+La canción se abre mediante un enlace de búsqueda en YouTube porque la página no incluye una copia del audio protegido por derechos de autor.
